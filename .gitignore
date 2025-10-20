@@ -1,0 +1,4 @@
+__pycache__
+tts_worker/models/*.onnx.json
+tts_worker/models/*.onnx
+tts_worker/venv
